@@ -1,75 +1,147 @@
-import { Scale, ShieldCheck } from 'lucide-react';
+import { motion } from 'framer-motion';
+import { Scale, ShieldCheck, ScrollText, AlertCircle, Camera, Wifi } from 'lucide-react';
 
 export default function Terms() {
+  const fadeUp = {
+    hidden: { opacity: 0, y: 30 },
+    visible: { opacity: 1, y: 0, transition: { duration: 0.6 } }
+  };
+
+  const stagger = {
+    hidden: { opacity: 0 },
+    visible: { opacity: 1, transition: { staggerChildren: 0.1 } }
+  };
+
   return (
-    <div className="w-full bg-zinc-50 min-h-screen py-16 text-zinc-950 font-sans">
+    <div className="w-full bg-zinc-50 min-h-screen py-24 text-zinc-950 font-sans">
       <div className="max-w-4xl mx-auto px-6">
         
-        <div className="mb-16">
-          <h1 className="text-4xl md:text-5xl font-bold tracking-tighter uppercase mb-6">Jogi Információk</h1>
-          <div className="h-px w-24 bg-emerald-600"></div>
-          <p className="mt-6 text-zinc-500 font-mono text-sm">Utolsó frissítés: 2026. május 1.</p>
-        </div>
+        <motion.div 
+          className="mb-20 text-center"
+          initial="hidden" animate="visible" variants={fadeUp}
+        >
+          <h1 className="text-4xl md:text-5xl font-bold tracking-tighter uppercase mb-6">Házirend és jogi információk</h1>
+          <div className="h-px w-24 bg-emerald-600 mx-auto mb-8"></div>
+          <p className="mt-6 text-zinc-500 font-mono text-sm">Utolsó frissítés: 2026. május 23.</p>
+        </motion.div>
 
         <div className="space-y-16">
           
-          {/* ÁSZF SZEKCIÓ */}
-          <section className="bg-white border border-zinc-200 p-8 md:p-12 shadow-sm">
+          {/* HÁZIREND SZEKCIÓ */}
+          <motion.section 
+            className="bg-white border border-zinc-200 p-8 md:p-12 shadow-sm"
+            initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-50px" }} variants={fadeUp}
+          >
             <div className="flex items-center gap-4 mb-8 border-b border-zinc-100 pb-6">
-              <Scale size={32} className="text-emerald-600" />
-              <h2 className="text-2xl font-bold uppercase tracking-tighter">Általános Szerződési Feltételek (ÁSZF)</h2>
+              <ScrollText size={32} className="text-emerald-600 shrink-0" />
+              <h2 className="text-2xl font-bold uppercase tracking-tighter">Házirend</h2>
             </div>
             
-            <div className="space-y-6 text-zinc-700 text-sm leading-relaxed font-light">
+            <div className="space-y-8 text-zinc-700 text-base leading-relaxed font-light">
+              <div>
+                <h3 className="text-zinc-900 font-bold uppercase tracking-widest text-xs mb-3">Érkezés és elutazás</h3>
+                <p>
+                  A szálláshely az érkezés napján 14:00 órától, az elutazás napján délelőtt 10:00 óráig áll rendelkezésre. 
+                  Előzetes egyeztetés alapján van lehetőség korábbi érkezésre vagy későbbi távozásra.
+                </p>
+              </div>
+
+              <div>
+                <h3 className="text-zinc-900 font-bold uppercase tracking-widest text-xs mb-3">Csendrendelet és pihenés</h3>
+                <p>
+                  A csendrendeletre és a szomszédokra való tekintettel este 22:00 és reggel 08:00 óra között hangoskodni, 
+                  erős zajjal járó tevékenységet folytatni szigorúan tilos.
+                </p>
+              </div>
+
+              <div>
+                <h3 className="text-zinc-900 font-bold uppercase tracking-widest text-xs mb-3">Dohányzás és biztonság</h3>
+                <p>
+                  Az épületben dohányozni (minden alternatív dohánytermékre vonatkozóan) szigorúan tilos! A kertben dohányzásra 
+                  kijelölt hely a terasz és a tűzrakóhely környéke. A szobákba tilos bevinni gyúlékony anyagot. Tüzet rakni kizárólag a kijelölt helyen, szélcsendben lehet.
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4 border-t border-zinc-100">
+                <div className="flex gap-3 items-start">
+                  <Wifi className="text-emerald-500 mt-1 shrink-0" size={20} />
+                  <p className="text-sm">A Wi-Fi ingyenes, a jelszót érkezéskor biztosítjuk.</p>
+                </div>
+                <div className="flex gap-3 items-start">
+                  <AlertCircle className="text-emerald-500 mt-1 shrink-0" size={20} />
+                  <p className="text-sm">Elektromos autó töltésére előzetes megbeszélés alapján, felár ellenében van lehetőség.</p>
+                </div>
+              </div>
+            </div>
+          </motion.section>
+
+          {/* ÁSZF SZEKCIÓ */}
+          <motion.section 
+            className="bg-zinc-950 text-white border border-zinc-800 p-8 md:p-12 shadow-sm"
+            initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-50px" }} variants={fadeUp}
+          >
+            <div className="flex items-center gap-4 mb-8 border-b border-zinc-800 pb-6">
+              <Scale size={32} className="text-emerald-500 shrink-0" />
+              <h2 className="text-2xl font-bold uppercase tracking-tighter text-white">Általános szerződési feltételek (ÁSZF)</h2>
+            </div>
+            
+            <div className="space-y-6 text-zinc-300 text-base leading-relaxed font-light">
               <p>
-                A jelen Általános Szerződési Feltételek (a továbbiakban: ÁSZF) tartalmazzák a Borostyán Vendégház (Mátraderecske) és a szálláshelyet lefoglaló vendég (a továbbiakban: Vendég) közötti jogviszony feltételeit.
+                A jelen ÁSZF tartalmazza a Borostyán Vendégház (3246 Mátraderecske, Kossuth Lajos út 50.) és a szálláshelyet lefoglaló vendég közötti jogviszony feltételeit.
               </p>
               
-              <h3 className="text-zinc-900 font-bold uppercase tracking-widest text-xs mt-8 mb-2">1. Foglalás és Fizetés</h3>
+              <h3 className="text-white font-bold uppercase tracking-widest text-xs mt-8 mb-2">Foglalás és fizetés</h3>
               <p>
-                A foglalás a weboldalon keresztül, az online foglalási rendszer használatával történik. A foglalás a rendszer által küldött automatikus visszaigazolással válik érvényessé. A szállásdíj kiegyenlítése a helyszínen érkezéskor, készpénzben vagy bankkártyával, illetve előre utalással lehetséges.
+                Nálunk nincs automatizált foglalórendszer, minden vendéggel személyesen foglalkozunk. A foglalás e-mailen vagy telefonon történő visszaigazolással válik érvényessé. A szállásdíj kiegyenlítése a helyszínen, készpénzben vagy banki átutalással lehetséges. SZÉP-kártyát jelenleg nem áll módunkban elfogadni.
               </p>
 
-              <h3 className="text-zinc-900 font-bold uppercase tracking-widest text-xs mt-8 mb-2">2. Lemondási Feltételek</h3>
+              <h3 className="text-white font-bold uppercase tracking-widest text-xs mt-8 mb-2">Felelősségvállalás</h3>
               <p>
-                A foglalás díjmentesen lemondható az érkezést megelőző 14. napig. A 14 napon belüli lemondás esetén a teljes szállásdíj 50%-a fizetendő kötbérként. Meg nem jelenés (no-show) esetén a teljes összeg 100%-a kerül kiszámlázásra.
-              </p>
-
-              <h3 className="text-zinc-900 font-bold uppercase tracking-widest text-xs mt-8 mb-2">3. Házirend és Felelősség</h3>
-              <p>
-                A Vendég köteles a szálláshelyet rendeltetésszerűen használni, a Házirendet betartani. A szálláshely területén okozott károkért a Vendég anyagi felelősséggel tartozik. A Vendégház nem vállal felelősséget a behozott értéktárgyakért.
+                A szálláshely területére behozott személyes tárgyakért, valamint az udvaron álló gépjárművek biztonságáért felelősséget nem vállalunk, azonban az udvart kamerarendszer védi. A szállás területén okozott kárt a károkozó 5 napon belül köteles megtéríteni.
               </p>
             </div>
-          </section>
+          </motion.section>
 
           {/* ADATVÉDELEM SZEKCIÓ */}
-          <section className="bg-white border border-zinc-200 p-8 md:p-12 shadow-sm">
+          <motion.section 
+            className="bg-white border border-zinc-200 p-8 md:p-12 shadow-sm"
+            initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-50px" }} variants={fadeUp}
+          >
             <div className="flex items-center gap-4 mb-8 border-b border-zinc-100 pb-6">
-              <ShieldCheck size={32} className="text-emerald-600" />
-              <h2 className="text-2xl font-bold uppercase tracking-tighter">Adatvédelmi Tájékoztató</h2>
+              <ShieldCheck size={32} className="text-emerald-600 shrink-0" />
+              <h2 className="text-2xl font-bold uppercase tracking-tighter">Adatvédelmi tájékoztató</h2>
             </div>
             
-            <div className="space-y-6 text-zinc-700 text-sm leading-relaxed font-light">
-              <p>
-                A Borostyán Vendégház kiemelt figyelmet fordít a személyes adatok védelmére, és a GDPR (Általános Adatvédelmi Rendelet) előírásainak megfelelően jár el.
-              </p>
+            <div className="space-y-6 text-zinc-700 text-base leading-relaxed font-light">
               
-              <h3 className="text-zinc-900 font-bold uppercase tracking-widest text-xs mt-8 mb-2">1. Kezelt Adatok Köre</h3>
+              <div className="bg-zinc-50 p-6 border border-zinc-100 mb-8 font-mono text-sm text-zinc-600">
+                <strong>Adatkezelő:</strong> Mezei Géza<br/>
+                <strong>Cím:</strong> 3246 Mátraderecske, Kossuth Lajos út 50.<br/>
+                <strong>NTAK szám:</strong> MA22039829<br/>
+                <strong>Adószám:</strong> 57720357-1-30
+              </div>
+
+              <h3 className="text-zinc-900 font-bold uppercase tracking-widest text-xs mb-2">Kezelt adatok köre és célja</h3>
               <p>
-                A foglalás során a következő adatokat kérjük be és tároljuk: Név, E-mail cím, Telefonszám. Ezek az adatok kizárólag a foglalás adminisztrációjához, a számlázáshoz és a kapcsolattartáshoz szükségesek.
+                A kapcsolatfelvétel és foglalás során bekért adatokat (név, e-mail, telefonszám, érkezés/távozás dátuma) kizárólag a foglalások kezelésére, kapcsolattartásra, számlázásra és törvényi kötelezettségek (pl. NTAK-adatszolgáltatás) teljesítésére használjuk.
               </p>
 
-              <h3 className="text-zinc-900 font-bold uppercase tracking-widest text-xs mt-8 mb-2">2. Sütik (Cookie-k) Használata</h3>
-              <p>
-                A weboldal böngészése során a rendszer kisméretű adatfájlokat (sütiket) ment a felhasználó eszközére. Ezek a sütik a munkamenet fenntartását és az oldal megfelelő működését (pl. a felugró ablakok kezelését) szolgálják. A sütik használatát a felhasználó a böngészőjében tilthatja le.
-              </p>
+              <div className="flex gap-4 items-start mt-6 bg-emerald-50 p-6 border border-emerald-100">
+                <Camera size={24} className="text-emerald-600 shrink-0 mt-1" />
+                <div>
+                  <h3 className="text-zinc-900 font-bold uppercase tracking-widest text-xs mb-2">Kamerás megfigyelés</h3>
+                  <p className="text-sm">
+                    A vendégház udvarán biztonsági kamerarendszer működik az ingatlan és a vendégek védelme érdekében. A felvételeket saját eszközön, biztonságosan tároljuk, és max. 3 napig őrizzük meg (kivételes eset hiányában).
+                  </p>
+                </div>
+              </div>
 
-              <h3 className="text-zinc-900 font-bold uppercase tracking-widest text-xs mt-8 mb-2">3. Adatok Törlése és Módosítása</h3>
+              <h3 className="text-zinc-900 font-bold uppercase tracking-widest text-xs mt-8 mb-2">Jogok és jogorvoslat</h3>
               <p>
-                A Vendég bármikor jogosult tájékoztatást kérni a róla tárolt adatokról, kérheti azok helyesbítését, illetve – a törvényben előírt számlázási adatok kivételével – azok törlését a megadott kapcsolattartási e-mail címen.
+                Ön jogosult tájékoztatást kérni, valamint kérheti adatai helyesbítését vagy törlését (a kötelezően megőrzendő számlázási adatok kivételével). Panaszával a Nemzeti Adatvédelmi és Információszabadság Hatósághoz (NAIH) fordulhat.
               </p>
             </div>
-          </section>
+          </motion.section>
 
         </div>
       </div>
