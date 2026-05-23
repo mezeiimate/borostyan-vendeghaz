@@ -28,6 +28,7 @@ export default function Layout() {
   const navLinks = [
     { name: 'Kezdőlap', path: '/' },
     { name: 'Szobák', path: '/szobak' },
+    { name: 'Látnivalók', path: '/latnivalok' },
     { name: 'Házirend & Árak', path: '/hazirend' },
     { name: 'Galéria', path: '/galeria' },
   ];

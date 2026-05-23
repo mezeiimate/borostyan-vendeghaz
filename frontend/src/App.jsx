@@ -6,14 +6,13 @@ import Pricing from './pages/Pricing';
 import Gallery from './pages/Gallery';
 import Booking from './pages/Booking';
 import Terms from './pages/Terms';
+import Attractions from './pages/Attractions';
 
 // Admin oldalak
 import Login from './pages/admin/Login';
 import Dashboard from './pages/admin/Dashboard';
 import Settings from './pages/admin/Settings';
 import Mofetta from './pages/latnivalok/Mofetta';
-// ...
-
 
 export default function App() {
   return (
@@ -28,6 +27,7 @@ export default function App() {
           <Route path="galeria" element={<Gallery />} />
           <Route path="foglalas" element={<Booking />} />
           <Route path="aszf" element={<Terms />} />
+          <Route path="latnivalok" element={<Attractions />} />
           <Route path="latnivalok/mofetta" element={<Mofetta />} />
         </Route>
 
