@@ -8,10 +8,10 @@ const categories = [
     icon: <HeartPulse size={32} className="text-emerald-600 mb-4" />,
     desc: 'Töltődj fel testben és lélekben – a környéken számos gyógy- és élményfürdő vár rád.',
     items: [
-      { name: 'Mátraderecskei Mofetta', desc: 'Természetes gyógyhely mozgásszervi panaszokra, pár perc sétára a vendégháztól.', link: '/latnivalok/mofetta' },
-      { name: 'Bükkszéki Gyógy- és Strandfürdő', desc: 'Salvus víz, gyógyulás és kikapcsolódás egy helyen.' },
-      { name: 'Demjén Termáltó', desc: 'Különleges termáltó és Barlangfürdő.' },
-      { name: 'Egri Termál- és Török Fürdő', desc: 'Történelmi fürdőélmény a város szívében.' }
+      { name: 'Mátraderecskei mofetta', desc: 'Természetes gyógyhely mozgásszervi panaszokra, pár perc sétára a vendégháztól.', link: '/latnivalok/mofetta' },
+      { name: 'Bükkszéki gyógy- és strandfürdő', desc: 'Salvus víz, gyógyulás és kikapcsolódás egy helyen.' },
+      { name: 'Demjén termáltó', desc: 'Különleges termáltó és Barlangfürdő.' },
+      { name: 'Egri termál- és török fürdő', desc: 'Történelmi fürdőélmény a város szívében.' }
     ]
   },
   {
@@ -19,11 +19,11 @@ const categories = [
     icon: <Castle size={32} className="text-emerald-600 mb-4" />,
     desc: 'Barangolj vissza a múltba, fedezd fel a környék kastélyait, várromjait és népi örökségeit!',
     items: [
-      { name: 'Siroki Vár', desc: 'Lenyűgöző kilátás, középkori hangulat a sziklákon.' },
-      { name: 'Károlyi Kastély', desc: 'Parádsasvár ékköve, gyönyörű építészeti műemlék.' },
-      { name: 'Kisnánai Várrom', desc: 'Késő középkori várrom és népi műemlék.' },
+      { name: 'Siroki vár', desc: 'Lenyűgöző kilátás, középkori hangulat a sziklákon.' },
+      { name: 'Károlyi kastély', desc: 'Parádsasvár ékköve, gyönyörű építészeti műemlék.' },
+      { name: 'Kisnánai várrom', desc: 'Késő középkori várrom és népi műemlék.' },
       { name: 'Kanázsvár rom', desc: 'Könnyű túracélpont Mátraderecske felett.' },
-      { name: 'Recski Tájház', desc: 'Palóc hagyományok és paraszti életmód bemutatása.' }
+      { name: 'Recski tájház', desc: 'Palóc hagyományok és paraszti életmód bemutatása.' }
     ]
   },
   {
@@ -32,11 +32,11 @@ const categories = [
     desc: 'A Mátra tele van csodaszép kirándulóhelyekkel, túraútvonalakkal, kilátókkal.',
     items: [
       { name: 'Kékestető', desc: 'Magyarország legmagasabb pontja, lenyűgöző panorámával.' },
-      { name: 'Sástó és Libegő', desc: 'Csónakázótó, kilátó és egy izgalmas libegőzés.' },
-      { name: 'Oxygen Adrenalin Park', desc: 'Lombkorona sétány és kalandpark az egész családnak.' },
+      { name: 'Sástó és libegő', desc: 'Csónakázótó, kilátó és egy izgalmas libegőzés.' },
+      { name: 'Oxygen adrenalin park', desc: 'Lombkorona sétány és kalandpark az egész családnak.' },
       { name: 'Sirok–Szajla tanösvények', desc: 'Többféle útvonal pihenőkkel és infótáblákkal.' },
       { name: 'Búzásvölgyi-tó', desc: 'Nyugodt horgásztó Recsk határában.' },
-      { name: 'Fehérkő Kilátó', desc: 'Könnyű túra Parád környékén pazar kilátással.' }
+      { name: 'Fehérkő kilátó', desc: 'Könnyű túra Parád környékén pazar kilátással.' }
     ]
   },
   {
@@ -44,9 +44,9 @@ const categories = [
     icon: <ShoppingBag size={32} className="text-emerald-600 mb-4" />,
     desc: 'Ha szereted a helyi ízeket, kézműves termékeket, ne hagyd ki ezeket!',
     items: [
-      { name: 'Palóc Piac', desc: 'Helyi termelők finomságai Parádsasváron.' },
-      { name: 'Kisasszony Piac', desc: 'Nyüzsgő termelői piac Egerben.' },
-      { name: 'Parádsasvári Üvegmanufaktúra', desc: 'Évszázados üvegfúvó mesterség testközelből.' }
+      { name: 'Palóc piac', desc: 'Helyi termelők finomságai Parádsasváron.' },
+      { name: 'Kisasszony piac', desc: 'Nyüzsgő termelői piac Egerben.' },
+      { name: 'Parádsasvári üvegmanufaktúra', desc: 'Évszázados üvegfúvó mesterség testközelből.' }
     ]
   },
   {
@@ -54,9 +54,9 @@ const categories = [
     icon: <Wine size={32} className="text-emerald-600 mb-4" />,
     desc: 'Ha egy kis városi pezsgésre vágysz, Eger csak egy rövid autóút – és rengeteg élményt tartogat.',
     items: [
-      { name: 'Egri Vár', desc: 'Magyarország egyik leghíresebb történelmi emlékhelye.' },
+      { name: 'Egri vár', desc: 'Magyarország egyik leghíresebb történelmi emlékhelye.' },
       { name: 'Szépasszony-völgy', desc: 'Borospincék, borkóstolás és páratlan gasztroélmények.' },
-      { name: 'Gárdonyi Géza Színház', desc: 'Kulturális feltöltődés a város szívében.' }
+      { name: 'Gárdonyi Géza színház', desc: 'Kulturális feltöltődés a város szívében.' }
     ]
   }
 ];
@@ -71,12 +71,29 @@ export default function Attractions() {
     <div className="w-full bg-zinc-50 py-24 text-zinc-950 font-sans">
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         
-        <div className="mb-20 text-center max-w-3xl mx-auto">
+        <div className="mb-20 text-center max-w-4xl mx-auto">
           <h1 className="text-4xl md:text-5xl font-bold tracking-tighter uppercase mb-6">Látnivalók a környéken</h1>
           <div className="h-px w-24 bg-emerald-600 mx-auto mb-8"></div>
-          <p className="text-lg text-zinc-600 font-light leading-relaxed">
+          <p className="text-lg text-zinc-600 font-light leading-relaxed mb-12">
             A Mátra és Mátraderecske környéke igazi kincsesláda a természet, a kultúra, a gyógyulás és a kalandok szerelmeseinek. Válogass kedvedre, és töltsd meg a pihenésed élményekkel!
           </p>
+          
+          {/* Térkép beillesztése */}
+          <motion.div 
+            className="w-full h-[400px] border-4 border-white shadow-xl bg-zinc-200"
+            initial="hidden" animate="visible" variants={fadeUp}
+          >
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d85632.12876611385!2d20.06316279999999!3d47.90425029999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1shu!2shu!4v1716462000000!5m2!1shu!2shu" 
+              width="100%" 
+              height="100%" 
+              style={{ border: 0 }} 
+              allowFullScreen="" 
+              loading="lazy" 
+              referrerPolicy="no-referrer-when-downgrade"
+              title="Mátra régió térkép"
+            ></iframe>
+          </motion.div>
         </div>
 
         <div className="space-y-24">
