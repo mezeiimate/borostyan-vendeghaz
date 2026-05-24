@@ -7,11 +7,6 @@ export default function Terms() {
     visible: { opacity: 1, y: 0, transition: { duration: 0.6 } }
   };
 
-  const stagger = {
-    hidden: { opacity: 0 },
-    visible: { opacity: 1, transition: { staggerChildren: 0.1 } }
-  };
-
   return (
     <div className="w-full bg-zinc-50 min-h-screen py-24 text-zinc-950 font-sans">
       <div className="max-w-5xl mx-auto px-6">
@@ -51,10 +46,10 @@ export default function Terms() {
 
                 <div>
                   <h3 className="text-zinc-900 font-bold uppercase tracking-widest text-xs mb-2 border-l-2 border-emerald-500 pl-2">Fizetés</h3>
-                  <p className="mb-2">A szállásdíj és az idegenforgalmi adó megfizetése érkezés előtt / távozáskor történik – megbeszélés alapján. A szálláshelyen a következő fizetési módok állnak rendelkezésre: készpénz és utalás (Szépkártyát nem áll módunkban elfogadni).</p>
+                  <p className="mb-2">A szállásdíj és az idegenforgalmi adó megfizetése érkezés előtt / távozáskor történik – megbeszélés alapján. A szálláshelyen a következő fizetési módok állnak rendelkezésre: készpénz és utalás (SZÉP-kártyát nem áll módunkban elfogadni).</p>
                   
                   <h3 className="text-zinc-900 font-bold uppercase tracking-widest text-xs mb-2 mt-6 border-l-2 border-emerald-500 pl-2">Látogatók fogadása</h3>
-                  <p className="mb-2">A vendégházat a megrendelésben szereplő, számú vendég veheti igénybe. Max.10+1 fő. A szállásadó jogosult - előzetes bejelentés nélkül - ellenőrizni, hogy a szálláshelyen a fizetett létszámban tartózkodnak-e.</p>
+                  <p className="mb-2">A vendégházat a megrendelésben szereplő számú vendég veheti igénybe, maximum 10+1 fő. A szállásadó jogosult - előzetes bejelentés nélkül - ellenőrizni, hogy a szálláshelyen a fizetett létszámban tartózkodnak-e.</p>
                   <p>A vendégházban a vendégeknek a tulajdonossal történő egyeztetés után lehetőségük van látogatók fogadására, kizárólag a közösségi helyiségekben. A megbeszélt időponton túl maradó látogatóknak a mindenkori szállásdíjat számoljuk fel. A csendrendeletre és a többi vendégünkre való tekintettel kérjük, mindenféle zajos tevékenységet legyenek szívesek mellőzni!</p>
                 </div>
 
@@ -79,7 +74,7 @@ export default function Terms() {
                 <div>
                   <h3 className="text-zinc-900 font-bold uppercase tracking-widest text-xs mb-2 border-l-2 border-emerald-500 pl-2">Kert, parkolás és egyéb</h3>
                   <p className="mb-2">Parkolni az udvar területén a kijelölt helyeken lehetséges. Elektromos autó töltésre előzetes megbeszélés alapján plusz költsége fejében van lehetőség. A kertet a házigazda gondozza. Szemetet ne dobáljanak el.</p>
-                  <p className="mb-2">Tüzet rakni kizárólag a kijelölt tűzrakó helyen, szélcsendben, egy vödör oltóvízzel felszerelkezve lehet, saját felelősségre. A kerti bográcsozáshoz minden eszközt a tulajdonos biztosít, melyek tisztán kerülnek visszaadásra. A fát a házigazda biztosítja.</p>
+                  <p className="mb-2">Tüzet rakni kizárólag a kijelölt tűzrakó helyen a kijelölt farakásból, szélcsendben, egy vödör oltóvízzel felszerelkezve lehet. A tűzrakó helyet a vendég saját felelősségére használhatja. Tűz esetén azonnal kezdje az oltást és hívja a tűzoltókat a 105-ös számon, majd értesítse a szállásadót is. A kerti bográcsozáshoz minden eszközt a tulajdonos biztosít, melyek tisztán kerülnek visszaadásra. A fát a házigazda biztosítja.</p>
                 </div>
                 <div>
                   <h3 className="text-zinc-900 font-bold uppercase tracking-widest text-xs mb-2 border-l-2 border-emerald-500 pl-2">Felelősség korlátozása</h3>
@@ -170,7 +165,7 @@ export default function Terms() {
                   <Camera size={16} className="text-emerald-600" /> Kamerás megfigyelés
                 </h3>
                 <p className="mb-2">A vendégház udvarán biztonsági kamerarendszer működik a vendégek, a szolgáltató és az ingatlan védelme érdekében. A kamerák kizárólag az udvar területét figyelik. A rendszer képrögzítésre és hangrögzítésre is alkalmas, és azt végzi is.</p>
-                <p className="mb-2">A felvételeket a Szolgáltató saját eszközön, biztonságosan tárolja, és csak az adatkezelés céljához szükséges ideig őrzi meg.</p>
+                <p className="mb-2">A felvételeket a Szolgáltató saját eszközön, biztonságosan tárolja, és csak az adatkezelés céljához szükséges ideig őrzi meg (maximum 3 nap).</p>
                 <p className="text-sm font-medium">Jogalap: a Szolgáltató jogos érdeke (GDPR 6. cikk (1) f)).</p>
               </div>
 

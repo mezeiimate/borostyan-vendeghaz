@@ -1,1 +1,110 @@
 ﻿@import "tailwindcss";
+
+/* --- MODERN NAPTÁR SZÍNEK ÉS FORMÁK --- */
+.rdrCalendarWrapper {
+  font-family: inherit !important;
+  font-size: 14px !important;
+  width: 100% !important;
+  background: transparent !important;
+}
+
+.rdrMonth {
+  width: 100% !important;
+  padding: 0 1em 1.5em 1em !important;
+}
+
+/* Kijelölések lekerekítése (Négyzetesebb dizájn) */
+.rdrDayShape, 
+.rdrDayHovered,
+.rdrSelected, 
+.rdrInRange, 
+.rdrStartEdge, 
+.rdrEndEdge {
+  border-radius: 8px !important;
+  box-shadow: none !important; 
+}
+
+/* Halvány rácsvonal a napok köré */
+.rdrDay {
+  height: 3.5em !important;
+  background: transparent !important;
+  border: 1px solid #f4f4f5; 
+}
+
+/* HÁTTÉRSZÍNEK */
+.rdrInRange {
+  background: #d1fae5 !important; 
+}
+.rdrStartEdge, .rdrEndEdge {
+  background: #059669 !important; 
+}
+
+/* --- SZÖVEGSZÍNEK ÉS KONTRAZST --- */
+
+/* 1. Alapértelmezett napok */
+.rdrDayNumber > span {
+  color: #27272a !important; 
+  font-weight: 500 !important;
+}
+
+/* 2. Letiltott / Foglalt napok */
+.rdrDayPassive .rdrDayNumber > span,
+.rdrDayDisabled .rdrDayNumber > span {
+  color: #d4d4d8 !important; 
+  font-weight: 400 !important;
+  text-decoration: line-through;
+}
+
+/* 3. Két dátum közötti napok (zöld sávban) */
+.rdrDay:not(.rdrDayPassive) .rdrInRange ~ .rdrDayNumber > span,
+.rdrDay:not(.rdrDayPassive) .rdrInRange ~ .rdrDayNumber span {
+  color: #064e3b !important; 
+  font-weight: 700 !important;
+}
+
+/* 4. Kezdő és végpont (sötétzöld háttéren fehér szöveg) */
+.rdrDay:not(.rdrDayPassive) .rdrStartEdge ~ .rdrDayNumber > span,
+.rdrDay:not(.rdrDayPassive) .rdrEndEdge ~ .rdrDayNumber > span,
+.rdrDay:not(.rdrDayPassive) .rdrSelected ~ .rdrDayNumber > span,
+.rdrDay:not(.rdrDayPassive) .rdrStartEdge ~ .rdrDayNumber span,
+.rdrDay:not(.rdrDayPassive) .rdrEndEdge ~ .rdrDayNumber span {
+  color: #ffffff !important;
+  font-weight: bold !important;
+}
+
+/* --- ÜNNEPNAPOK KEZELÉSE --- */
+/* Szabad ünnepnap (Élénk piros) */
+.holiday-text {
+  color: #ef4444 !important; 
+  font-weight: 900 !important;
+}
+
+/* Foglalt / Múltbeli ünnepnap (Halvány piros és áthúzott) */
+.rdrDayPassive .holiday-text,
+.rdrDayDisabled .holiday-text {
+  color: #fca5a5 !important; 
+  font-weight: 400 !important;
+  text-decoration: line-through;
+}
+
+/* Fehér szöveg, ha az ünnepnap egy zöld kijelölés széle */
+.rdrDay:not(.rdrDayPassive) .rdrStartEdge ~ .rdrDayNumber .holiday-text,
+.rdrDay:not(.rdrDayPassive) .rdrEndEdge ~ .rdrDayNumber .holiday-text,
+.rdrDay:not(.rdrDayPassive) .rdrSelected ~ .rdrDayNumber .holiday-text {
+  color: #ffffff !important;
+}
+
+/* Mai nap zöld aláhúzása */
+.rdrDayToday .rdrDayNumber span:after {
+  background: #059669 !important;
+  bottom: 4px;
+}
+
+/* Hónapváltó gombok (esztétika) */
+.rdrNextPrevButton {
+  background: #f4f4f5 !important;
+  border-radius: 8px !important;
+}
+.rdrNextPrevButton:hover {
+  background: #e4e4e7 !important;
+}
